@@ -1,13 +1,13 @@
 # Privacy Policy for Storm Cloud
 
-**Last Updated**: November 2, 2026
+**Last Updated**: December 10, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
 
 Storm Cloud is an action game in which you play a storm cloud. Your progress is saved on your phone only. There are no accounts, and no servers of ours receive your data.
 
-The game is free, with every arena and intensity level included. Its only income is optional rewarded ads from Google AdMob, which you choose to watch for an in-game bonus. Google's ad software collects some device data to show and measure ads, as described below.
+The game is free, with every arena and intensity level included. Its only income is optional rewarded ads from Google AdMob, which you choose to watch for an in-game bonus. Google's ad software collects some device data to show and measure ads, and Google's Firebase software collects anonymous game events and crash reports so we can improve the game, both as described below.
 
 ## Your game data stays on your device
 
@@ -54,13 +54,35 @@ Ads need an internet connection. Playing the game never does.
 
 **Your choices**: you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your phone).
 
+## Analytics and crash reports
+
+The Android app uses Google Firebase Analytics and Firebase Crashlytics, provided by Google, to understand how the
+game is played and to fix crashes.
+
+- **Firebase Analytics** records game events: when a run starts and ends (arena, intensity, time survived, level
+  reached, invaders defeated, whether the boss was reached or beaten), Overtime choices, whether a rewarded ad was
+  watched to the end, finishing or skipping the tutorial, upgrades bought and achievements earned. Along with these,
+  Firebase collects the app instance ID, the device model, the Android and app versions, and the approximate
+  location derived from the IP address. Analytics is on only where the consent form allows it: in the EEA, the UK
+  and Switzerland it stays off until you answer the form, and you can change your answer with the Privacy options
+  button in the game.
+- **Firebase Crashlytics** records crash reports when the app crashes or hits an error: the error and its stack
+  trace, the device model, the Android and app versions, and a Crashlytics installation ID. It is always on, because
+  it is needed to keep the game working.
+
+Neither collects your name, email address, contacts or precise location, and there are no accounts. Your game save
+stays on your phone. Google processes this data under its own privacy policy
+(https://policies.google.com/privacy) and Firebase's terms
+(https://firebase.google.com/support/privacy). Analytics data is kept for the retention period set in the game's
+Firebase project (2 months); crash reports are kept for 90 days. The web version of the game uses neither.
+
 ## Sharing
 
 When you tap **Share** after a daily storm, the game opens your phone's share menu with a short text: your score, the arena, your streak and a link to the game. If no share menu is available, the text is copied to your clipboard instead. Nothing is shared unless you choose an app and send it.
 
 ## Permissions
 
-- **Internet and network state**: for ads only
+- **Internet and network state**: for ads, analytics and crash reports
 - **Advertising ID and ad services**: used by Google's ads SDK, as described above
 
 ## Children
@@ -69,9 +91,9 @@ The game is not directed at children under 13, and we do not knowingly collect p
 
 ## Your rights
 
-We do not hold personal data about you on any server, so there is nothing for us to access, correct or delete. Your on-device data is under your control, as described above. For data processed by Google for advertising, see Google's privacy policy and controls.
+We do not hold personal data about you on any server, so there is nothing for us to access, correct or delete. Your on-device data is under your control, as described above. For data processed by Google for advertising, analytics and crash reports, see Google's privacy policy and controls.
 
-For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising data is processed by Google as described above.
+For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising, analytics and crash data is processed by Google as described above.
 
 ## Changes
 
