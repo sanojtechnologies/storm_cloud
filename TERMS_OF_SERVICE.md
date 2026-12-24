@@ -1,6 +1,6 @@
 # Terms of Service for Storm Cloud
 
-**Last Updated**: November 2, 2026  
+**Last Updated**: December 24, 2026  
 **Published by**: Sanoj Technologies
 
 ## 1. Acceptance of Terms
@@ -33,16 +33,17 @@ You may NOT:
 - **Our property:** the App name, logo, arenas, characters and artwork.
 - **Your rights:** you retain no ownership rights to the App itself.
 
-## 6. Free Game and Rewarded Ads
+## 6. Free Game, Rewarded Ads and Remove Ads
 
-- **Everything is free:** all arenas, Storm Intensity tiers, clouds and daily storms are included and unlock by playing. There are no in-app purchases.
-- **Rewarded ads:** the App's only income is optional ads provided by Google AdMob. An ad is shown only when you tap a button that says what it pays: a second chance after your cloud is defeated, doubling a run's rain, a daily rain barrel, or a boosted start. Each is limited: one second chance and one doubling per run, one rain barrel per day, and one boosted start armed at a time.
+- **The whole game is free:** all arenas, Storm Intensity tiers, clouds and daily storms are included and unlock by playing.
+- **Rewarded ads:** the App shows optional ads provided by Google AdMob. An ad is shown only when you tap a button that says what it pays: a second chance after your cloud is defeated, doubling a run's rain, a daily rain barrel, or a boosted start. Each is limited: one second chance and one doubling per run, one rain barrel per day, and one boosted start armed at a time.
 - **No ad is required:** declining an ad never removes content or slows progress; it only forgoes that bonus.
+- **Remove ads:** an optional one-time purchase through Google Play. It gives you the four rewards above without watching ads, with the same limits. It is not a subscription. It belongs to the Google account that bought it and can be restored on another phone with that account. Google Play shows the price before you pay and handles payment and refunds under its own terms. If a purchase is refunded, the ads return. Your legal rights as a consumer stay.
 - **Failed ads:** if an ad fails to load or is closed early, no benefit is granted, except the second chance, which the App grants anyway.
 
 ## 7. Rain, Upgrades and Progress
 
-- **Rain**: Rain is earned by playing and spent in the App on permanent upgrades and cloud colours. Rain cannot be bought, sold, or exchanged, and has no real-world or cash value
+- **Rain**: Rain is earned by playing and spent in the App on permanent upgrades and cloud colours. Rain is not sold and cannot be exchanged, and has no real-world or cash value
 - **Clouds, cloud colours, achievements, evolutions and streaks**: These are game achievements with no real-world value
 - **Rewarded ads**: Watching an optional rewarded ad grants the stated in-game benefit, as described in section 6
 - **Progress storage**: Your progress is stored on your device only. We hold no copy and cannot restore it ourselves; your device's own backup (for example Android backup) may restore it on a new or reset device
@@ -123,7 +124,7 @@ If downloaded from app stores, you also agree to their terms:
 
 ## 19. Open Source
 
-This app uses open-source libraries, including Phaser and Capacitor, under their respective licenses.
+This app uses open-source libraries, including Phaser and Capacitor, and the Capgo native purchases plugin (Mozilla Public License 2.0), under their respective licenses.
 
 ## 20. Changes to Terms
 
@@ -134,10 +135,10 @@ We may update these Terms. Continued use after changes constitutes acceptance of
 By using Storm Cloud, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service. You also acknowledge that:
 - Rain, upgrades, and other game items have no real-world value
 - Your progress is stored only on your device
-- The App is free and can show optional rewarded ads provided by Google AdMob
+- The App is free, can show optional rewarded ads provided by Google AdMob, and offers one optional purchase, Remove ads
 
 ---
 
-**Effective Date**: November 2, 2026
+**Effective Date**: December 24, 2026
 
 **Thank you for playing Storm Cloud!**
